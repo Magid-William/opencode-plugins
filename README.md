@@ -29,6 +29,7 @@ not copied here.
 | command | what it does |
 |---|---|
 | [`bro`](commands/bro.md) | repeat the last response as a tweet |
+| [`ex`](commands/ex.md) | explain an English sentence/comment: summary, tone, formal rewrite and grammar, culture trivia, replies, Arabic gist; optional `[tags]` prefix for context |
 | [`model-pick`](commands/model-pick.md) | pick the best model for a task, or for continuing the session |
 | [`obsidian`](commands/obsidian.md) | read one Obsidian vault file and continue the conversation about it |
 | [`prog`](commands/prog.md) | tweet-size summary of progress so far |
@@ -84,6 +85,7 @@ Copying overwrites files of the same name, so back up anything you have edited l
 │   └── task-runner.md
 ├── commands/
 │   ├── bro.md
+│   ├── ex.md
 │   ├── model-pick.md
 │   ├── obsidian.md
 │   ├── prog.md
